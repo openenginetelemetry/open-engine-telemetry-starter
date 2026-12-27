@@ -22,17 +22,18 @@ You'll see a line that says what it measures, then a line for each sample:
 [1,711,1911,3.006]
 ```
 
-That text is already a log. To save some and check it, with Node installed:
+That text is already a log. To save some and check it, with Python installed:
 
 ```bash
 pip install pyserial
 python tools/capture.py /dev/ttyUSB0 10 check.oet
-npx open-engine-telemetry check.oet
 ```
 
-If npm can't find `open-engine-telemetry`, it isn't published yet. Open the file on the format's [Check a log](https://openenginetelemetry.org/check/) page instead.
+Then open `check.oet` on the format's [Check a log](https://openenginetelemetry.org/check/) page. It reads the file in your browser and doesn't send it anywhere.
 
 ## Make it yours
+
+To start a repository of your own, choose "Use this template" on [the starter's page](https://github.com/openenginetelemetry/open-engine-telemetry-starter).
 
 1. Change the maker and model in `src/readings.cpp`, where it says `"Example", "Starter logger"`.
 2. Read [HARDWARE.md](HARDWARE.md) before you wire anything to a car.
@@ -46,8 +47,14 @@ Each start makes a new file on the card, `drive-0001.oet` and so on. Press the B
 
 ## What has been tried
 
-The tests compile it for an ESP32 and an ESP32-S3. The demo has also run on a simulated ESP32, without Bluetooth or a card, and what it sent over USB passed the format's checker. **It hasn't been tried on a real board, over Bluetooth, with a card or in a car yet.** If you do, [tell us](https://openenginetelemetry.org) what happened.
+The tests compile it for an ESP32 and an ESP32-S3. The demo has also run on a simulated ESP32, without Bluetooth or a card, and what it sent over USB passed the format's checker. **It hasn't been tried on a real board, over Bluetooth, with a card or in a car yet.** If you do, [tell us what happened](https://github.com/openenginetelemetry/open-engine-telemetry/discussions).
+
+## Taking part
+
+[CONTRIBUTING.md](CONTRIBUTING.md) says where to report a problem or send a fix. Report a security problem [privately](SECURITY.md).
 
 ## License
 
 [Apache License 2.0](LICENSE). You can use it in closed and commercial products.
+
+Not connected with OpenTelemetry®.

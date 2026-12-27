@@ -34,7 +34,7 @@ What that prints is already a log. Save it to a file ending in `.oet`.
 
 ## Install
 
-- **Arduino IDE:** download the library as a ZIP, then Sketch > Include Library > Add .ZIP Library.
+- **Arduino IDE:** download [the library as a ZIP](https://github.com/openenginetelemetry/open-engine-telemetry-arduino/archive/refs/heads/main.zip), then Sketch > Include Library > Add .ZIP Library.
 - **PlatformIO:** put the library's folder in your project's `lib/`.
 
 ## Name your readings
@@ -83,6 +83,10 @@ const OetCalculated kCalculated[] = {OetCalculated("mixture.lambda", "lambda", "
 
 ## What has been tried
 
-The tests run the library on a computer and read what it sends with the format's reference code. The examples compile for an Uno and for ESP32 boards. **It hasn't been tried on a real board or with a phone yet.**
+The tests run the library on a computer and read what it sends with the format's reference code. The USB example compiles for an Uno, and all three for an ESP32. **It hasn't been tried on a real board or with a phone yet.** If you do, [tell us what happened](https://github.com/openenginetelemetry/open-engine-telemetry/discussions).
+
+## Taking part
+
+[CONTRIBUTING.md](CONTRIBUTING.md) says where to report a problem or send a fix. Report a security problem [privately](SECURITY.md).
 
 Not connected with OpenTelemetry®. [Apache License 2.0](LICENSE).

@@ -42,9 +42,16 @@ With a board connected, save ten seconds of what it sends and check it against t
 ```bash
 pio run -e demo -t upload
 python tools/capture.py /dev/ttyUSB0 10 check.oet
-npx open-engine-telemetry check.oet
 ```
 
-It should print `ok`. If npm can't find the package, it isn't published yet: ask for a copy of the format's repository and run its `tools/check.mjs`. A line of type `fault` in the file that starts "Firmware mistake" means that a `record()` call doesn't match its stream.
+The checker is in the format's repository and needs Node 22 or later. Get it once, outside this project, then run it:
+
+```bash
+git clone https://github.com/openenginetelemetry/open-engine-telemetry ../open-engine-telemetry
+npm ci --prefix ../open-engine-telemetry
+node ../open-engine-telemetry/tools/check.mjs check.oet
+```
+
+It should print `ok`. Don't use `npx open-engine-telemetry`: that package isn't published yet. A line of type `fault` in the file that starts "Firmware mistake" means that a `record()` call doesn't match its stream.
 
 Say what you tested on a real board, and what you only compiled. Before you write anything beyond this, such as a drive's setup, warning limits or another connection, read the [specification](https://openenginetelemetry.org/spec.md).

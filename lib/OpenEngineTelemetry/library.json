@@ -4,6 +4,7 @@
   "description": "Log and stream engine readings in Open Engine Telemetry, an open format that any app can read: USB, SD card, and Bluetooth Low Energy on an ESP32",
   "keywords": ["telemetry", "engine", "automotive", "data-logging", "lambda", "bluetooth-low-energy"],
   "homepage": "https://openenginetelemetry.org",
+  "repository": { "type": "git", "url": "https://github.com/openenginetelemetry/open-engine-telemetry-arduino.git" },
   "license": "Apache-2.0",
   "authors": [{ "name": "Open Engine Telemetry", "email": "contact@openenginetelemetry.com", "maintainer": true }],
   "frameworks": "arduino",
