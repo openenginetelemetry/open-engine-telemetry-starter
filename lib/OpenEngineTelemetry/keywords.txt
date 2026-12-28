@@ -1,0 +1,17 @@
+OetDevice	KEYWORD1
+OetWriter	KEYWORD1
+OetPacker	KEYWORD1
+OetBle	KEYWORD1
+OetChannel	KEYWORD1
+OetStream	KEYWORD1
+OetCalculated	KEYWORD1
+OetPoint	KEYWORD1
+oetNextRun	KEYWORD2
+beginLive	KEYWORD2
+beginFile	KEYWORD2
+sample	KEYWORD2
+sampleArray	KEYWORD2
+event	KEYWORD2
+describe	KEYWORD2
+due	KEYWORD2
+poll	KEYWORD2
