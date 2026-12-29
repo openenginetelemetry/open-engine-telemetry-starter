@@ -34,7 +34,7 @@ What that prints is already a log. Save it to a file ending in `.oet`.
 
 ## Install
 
-- **Arduino IDE:** download [the library as a ZIP](https://github.com/openenginetelemetry/open-engine-telemetry-arduino/archive/refs/heads/main.zip), then Sketch > Include Library > Add .ZIP Library.
+- **Arduino IDE:** Tools > Manage Libraries, then search for `OpenEngineTelemetry`. Or download [the library as a ZIP](https://github.com/openenginetelemetry/open-engine-telemetry-arduino/archive/refs/heads/main.zip), then Sketch > Include Library > Add .ZIP Library.
 - **PlatformIO:** put the library's folder in your project's `lib/`.
 
 ## Name your readings
