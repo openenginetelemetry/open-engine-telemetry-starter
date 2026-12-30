@@ -6,7 +6,7 @@
   "homepage": "https://openenginetelemetry.org",
   "repository": { "type": "git", "url": "https://github.com/openenginetelemetry/open-engine-telemetry-arduino.git" },
   "license": "Apache-2.0",
-  "authors": [{ "name": "Open Engine Telemetry", "email": "contact@openenginetelemetry.com", "maintainer": true }],
+  "authors": [{ "name": "Open Engine Telemetry", "email": "contact@openenginetelemetry.org", "maintainer": true }],
   "frameworks": "arduino",
   "platforms": "*",
   "headers": "OpenEngineTelemetry.h"
